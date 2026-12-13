@@ -1,8 +1,5 @@
 (function(){
 var d=document,r=d.documentElement;r.classList.add('js');
-// Family image choice: set data-family-image on the figure in index.html to "photo" or "sketch".
-var fam=d.querySelector('[data-family-image="sketch"]');
-if(fam){fam.classList.add('sketch');fam.querySelectorAll('source,img').forEach(function(el){['src','srcset'].forEach(function(a){if(el.hasAttribute(a)){el.setAttribute(a,el.getAttribute(a).replace(/\/family(-800)?\.(webp|jpg)/g,'/family-sketch$1.$2'))}})});var fi=fam.querySelector('img');fi.setAttribute('width','1152');fi.setAttribute('height','864');}
 var bar=d.querySelector('.bar');
 function onScroll(){bar.classList.toggle('solid',window.scrollY>40)}
 onScroll();window.addEventListener('scroll',onScroll,{passive:true});
