@@ -79,7 +79,13 @@
 
   <section class="standards wrap" id="standards" aria-labelledby="sh">
     <p class="label" id="sh">Standards</p>
-    <ul class="strip">
+    <figure class="family reveal" data-family-image="photo"> <!-- family image: "photo" or "sketch" -->
+      <picture>
+        <source type="image/webp" srcset="/assets/img/family-800.webp 800w, /assets/img/family.webp 1248w" sizes="(max-width: 900px) calc(100vw - 2.5rem), min(calc(100vw - 9rem), 1296px)">
+        <img src="/assets/img/family.jpg" srcset="/assets/img/family-800.jpg 800w, /assets/img/family.jpg 1248w" sizes="(max-width: 900px) calc(100vw - 2.5rem), min(calc(100vw - 9rem), 1296px)" width="1248" height="832" loading="lazy" decoding="async" alt="The Sanzberro family.">
+      </picture>
+    </figure>
+        <ul class="strip">
       <li class="reveal"><h3>Family-owned</h3><p>Closely held, with no one to answer to but the work.</p></li>
       <li class="reveal"><h3>Independent</h3><p>Our decisions are our own, and so are the consequences.</p></li>
       <li class="reveal"><h3>Long-term</h3><p>Patience is a strategy. We build to last, not to flip.</p></li>
