@@ -126,6 +126,7 @@ section.wrap{padding-top:clamp(6rem,16vw,13rem);padding-bottom:clamp(1rem,4vw,3r
 .row h3{font-size:clamp(2.4rem,5.2vw,4.75rem)}
 .lede{max-width:36rem}
 
-.family{margin:0 0 clamp(2.5rem,5vw,4.5rem);border-top:1px solid rgba(201,173,120,.35);border-bottom:1px solid rgba(201,173,120,.35);background:#111110}
+.family{width:min(480px,100%);margin:0 auto clamp(2.5rem,5vw,4.5rem);border-top:1px solid rgba(201,173,120,.35);border-bottom:1px solid rgba(201,173,120,.35);background:#111110}
 .family picture{display:block}
 .family img{display:block;width:100%;height:auto;aspect-ratio:1152/864;object-fit:cover}
+@media (max-width:640px){.family{width:80%}}
